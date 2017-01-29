@@ -44,8 +44,8 @@ For more information see [these slides](https://speakerdeck.com/palkan/railsclub
 
 - [Using AnyCable with Rails](Using-AnyCable-with-Rails)
 
-- [Using AnyCable with other Ruby frameworks]()
+- [Using AnyCable with other Ruby frameworks](Using-AnyCable-with-Ruby-(non-Rails))
 
 - [How to write your own AnyCable WebSocket server]()
 
-- [How to write my own AnyCable-compatible application framework]()
+- [How to write my own AnyCable-compatible application framework](Using-AnyCable-with-Ruby-(non-Rails)#custom-backend-framework)
