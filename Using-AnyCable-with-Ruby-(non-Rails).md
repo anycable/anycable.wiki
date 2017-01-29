@@ -48,7 +48,18 @@ class Connection
   def handle_channel_command(identifier, command, data)
     ...
   end
+  
+  # Returns any string which can be used later in .create function to initiate connection.
+  def identifiers_json
+  end
 end
 ```
+
+`Connection#handle_channel_command` should return truthy value on success (i.e. when subscription is confirmed or action is called).
+
+*NOTE*: connection instance is initiated on every request, so it should be state-less (except from `identifiers_json`).
+
+To send a message to a client you should call `socket#transmit`.
+For manipulating with streams use `socket#subscribe`, `socket#unsubscribe` and `socket#unsubscribe_from_all`.
 
 See [test factory](https://github.com/anycable/anycable/blob/master/spec/support/test_factory.rb) for example.
