@@ -42,7 +42,7 @@ For more information see [these slides](https://speakerdeck.com/palkan/railsclub
 
 ## Where to go from here?
 
-- [Using AnyCable with Rails]()
+- [Using AnyCable with Rails](Using-AnyCable-with-Rails)
 
 - [Using AnyCable with other Ruby frameworks]()
 
