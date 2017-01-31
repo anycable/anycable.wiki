@@ -279,7 +279,7 @@ func socket_disconn(socket_handle) {
   
   # Make a call and get a response – DisconnectResponse:
   #    status – Status::SUCCESS | Status::ERROR – status enum is a part of rpc.proto
-  # Actually, response status doesn't matter here, we should cleanup  
+  # Actually, response status does not matter here, we should cleanup  
   rpc::Disconnect(payload)
 }
 ```
