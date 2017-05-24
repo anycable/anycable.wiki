@@ -15,7 +15,7 @@ For backend logic you can:
 
 ## How does AnyCable work?
 
-![](https://cdn.evilmartians.com/front/posts/anycable-actioncable-on-steroids/Scheme2-f432434.png)
+![](https://s3.amazonaws.com/anycable/Scheme.png)
 
 AnyCable WebSocket server is responsible for handling clients, or sockets. That includes:
 
