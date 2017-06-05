@@ -4,7 +4,7 @@ AnyCable can be used without Rails, thus allowing you to use ActionCable-like fu
 
 There is a ready-to-go framework – [Lite Cable](https://github.com/palkan/litecable) – which can be used for application logic. It also supports AnyCable out-of-the-box.
 
-See [Lite Cable Sinatra example](https://github.com/palkan/litecable/tree/master/examples/sinatra).
+See [Lite Cable Sinatra example](https://github.com/palkan/litecable/tree/master/examples/sinatra) and read about [Connecting LiteCable to Hanami](http://gabrielmalakias.com.br/ruby/hanami/iot/2017/05/26/websockets-connecting-litecable-to-hanami.html) by [@GabrielMalakias](https://github.com/GabrielMalakias).
 
 ## Custom Backend Framework
 
