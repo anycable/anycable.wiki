@@ -111,3 +111,8 @@ cookies[:val] = { value: '1', domain: :all }
 ```
 
 **NOTE**: It's impossible to set cookies for `.herokuapp.com`. [Read more](https://devcenter.heroku.com/articles/cookies-and-herokuapp-com).
+
+
+## More questions/problems?
+
+Feel free to [open an issue](https://github.com/anycable/anycable/issues).
