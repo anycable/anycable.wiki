@@ -69,6 +69,8 @@ heroku buildpacks:add heroku/ruby -a anycable-demo-rpc
 
 # Set config var
 heroku config:set ANYCABLE_DEPLOYMENT=true -a anycable-demo-rpc
+# Don't forget to add RAILS_ENV if using Rails
+heroku config:set RAILS_ENV=production -a anycable-demo-rpc 
 ```
 
 Then, we have to tweak our `anycable` script to automatically launch `anycable-go`:
