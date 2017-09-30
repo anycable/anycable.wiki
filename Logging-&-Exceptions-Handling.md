@@ -5,7 +5,6 @@
 By default, the AnyCable logger logs to STDOUT with `INFO` severity but can be easily configured: use `log_file` and `log_level` configuration parameters to customize logging behaviour, for example:
 
 ```sh
-// thru env vars
 ANYCABLE_LOG_FILE=logs/anycable.log ANYCABLE_LOG_LEVEL=debug ruby my_anycable_server.rb
 ```
 
