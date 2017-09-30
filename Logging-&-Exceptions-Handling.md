@@ -38,5 +38,5 @@ AnyCable captures all errors happening in your application code (i.e. your chann
 You can attach your own error handler, for example, to send notifications somewhere (Honeybadger, Sentry, etc):
 
 ```ruby
-Anycable.config.error_handlers << Proc.new { |ex| Honeybadger.notify(ex) }
+Anycable.error_handlers << Proc.new { |ex| Honeybadger.notify(ex) }
 ```
