@@ -43,7 +43,7 @@ heroku create anycable-demo
 # Add necessary addons
 # NOTE: we need at least Redis
 heroku addons:create heroku-postgresql 
-heroku addons:create redis-postgresql
+heroku addons:create heroku-redis
 
 # Deploy application
 git push heroku master
