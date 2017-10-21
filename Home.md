@@ -10,6 +10,8 @@ AnyCable allows you to use any WebSocket server (written in any language) as a r
 
 [Using AnyCable with Ruby (non-Rails)](Using-AnyCable-with-Ruby-(non-Rails))
 
+[Logging & Exceptions Handling](Logging-&-Exceptions-Handling)
+
 [List of Compatible Servers](List-of-Compatible-Servers)
 
 [Writing Custom AnyCable Server](Writing-Custom-AnyCable-Server)
