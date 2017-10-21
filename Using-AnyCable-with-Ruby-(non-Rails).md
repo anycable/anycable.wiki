@@ -14,10 +14,10 @@ AnyCable initiates a _connection_ object for every request using user-provided f
 
 ```ruby
 # Specify factory
-AnyCable.config.connection_factory = MyConnectionFactory
+AnyCable.connection_factory = MyConnectionFactory
 
-# And then AnyCable calls .create method on your factory
-connection = factory.create(socket, options)
+# And then AnyCable calls .call method on your factory
+connection = factory.call(socket, options)
 ```
 
 Where:
