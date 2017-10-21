@@ -1,4 +1,4 @@
-**NOTE:** AnyCable >= 0.5.0 (upcoming).
+**NOTE:** AnyCable >= 0.5.0.
 
 ## Logging
 
