@@ -149,6 +149,7 @@ func socket_conn(socket_handle) {
   # We need request URL and cookies (if we want to use cookie-based authentication)
   var url = socket_handle.url()
   # Extract Cookie header and build a map { 'Cookie' => cookie_val }
+  # NOTE: you MAY provide more headers if you want
   var headers = header('Cookie', socket_handle.header('Cookie'));
 
   # Then generate a payload (build protobuf msg)
@@ -178,6 +179,10 @@ func socket_conn(socket_handle) {
   } else {
     # if Status is not SUCCESS we should disconnect the socket
     socket_handle.close()
+    
+    # non-SUCCESS status could be:
+    #  - ERROR - there was an en exception during the call; in this case we also have response.error_msg()
+    #  - FAILURE - application-level "rejection" (e.g. authentication failed)
   }
 }
 ```
@@ -204,11 +209,12 @@ func socket_data(socket_handle, msg) {
   var payload = pb::CommandMessage(type, identifier, socket_handle.identifiers(), data)
   
   # Make a call and get a response – ConnectionResponse:
-  #    status – Status::SUCCESS | Status::ERROR – status enum is a part of rpc.proto
+  #    status – Status::SUCCESS | Status::FAILURE | Status::ERROR– status enum is a part of rpc.proto
   #    disconnect – bool – whether to disconnect client or not
   #    stop_streams – bool – whether to stop all existing subscriptions for the channel
   #    streams – list of strings – new subscriptions
   #    transmissions - list of strings – messages to send to the client
+  #    error_msg – error message in case of ERROR
   var response = rpc::Command(payload)
   
   # handle response
