@@ -71,6 +71,11 @@ heroku buildpacks:add heroku/ruby -a anycable-demo-rpc
 heroku config:set ANYCABLE_DEPLOYMENT=true -a anycable-demo-rpc
 # Don't forget to add RAILS_ENV if using Rails
 heroku config:set RAILS_ENV=production -a anycable-demo-rpc 
+
+# And don't forget to push code to the RPC app
+git push rpc master
+
+# NOTE: you should update both applications every time, i.e. run `git push heroku master && git push rpc master`
 ```
 
 Then, we have to tweak our `anycable` script to automatically launch `anycable-go`:
