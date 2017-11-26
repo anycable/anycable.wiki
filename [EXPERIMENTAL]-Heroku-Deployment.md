@@ -75,7 +75,8 @@ heroku config:set RAILS_ENV=production -a anycable-demo-rpc
 # And don't forget to push code to the RPC app
 git push rpc master
 
-# NOTE: you should update both applications every time, i.e. run `git push heroku master && git push rpc master`
+# NOTE: you should update both applications every time,
+# i.e. run `git push heroku master && git push rpc master`
 ```
 
 Then, we have to tweak our `anycable` script to automatically launch `anycable-go`:
