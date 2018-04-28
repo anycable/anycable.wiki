@@ -16,7 +16,7 @@ AnyCable allows you to use any WebSocket server (written in any language) as a r
 
 [Writing Custom AnyCable Server](Writing-Custom-AnyCable-Server)
 
-[[EXPERIMENTAL] Heroku Deployment](%5BEXPERIMENTAL%5D-Heroku-Deployment)
+[Heroku Deployment](Heroku-Deployment)
 
 ## Resources
 
