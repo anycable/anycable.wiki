@@ -1,5 +1,7 @@
 Welcome to the AnyCable wiki!
 
+**NOTE**: this wiki contains documentation for AnyCable <= 0.5.x. For AnyCable >= 0.6.0 see [the official documentation website](https://docs.anycable.io/).
+
 AnyCable allows you to use any WebSocket server (written in any language) as a replacement for your Ruby server (such as Faye, ActionCable, etc).
 
 ## Documentation
