@@ -1,3 +1,5 @@
+**NOTE:** this Wiki is for versions < 0.6.0; for versions 0.6.0+ see the [official docs](https://docs.anycable.io/#/heroku).
+
 # The Problems
 
 Deploying applications using AnyCable on Heroku is a little bit tricky due to the following limitations.
