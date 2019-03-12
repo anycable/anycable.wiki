@@ -1,3 +1,5 @@
+**NOTE:** this Wiki is for versions < 0.6.0; for versions 0.6.0+ see the [official docs](https://docs.anycable.io/).
+
 AnyCable can be used without Rails, thus allowing you to use ActionCable-like functionality in your app.
 
 ## Lite Cable
